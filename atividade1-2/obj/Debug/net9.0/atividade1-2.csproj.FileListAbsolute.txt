@@ -1,0 +1,14 @@
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\bin\Debug\net9.0\atividade1-2.exe
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\bin\Debug\net9.0\atividade1-2.deps.json
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\bin\Debug\net9.0\atividade1-2.runtimeconfig.json
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\bin\Debug\net9.0\atividade1-2.dll
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\bin\Debug\net9.0\atividade1-2.pdb
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\obj\Debug\net9.0\atividade1-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\obj\Debug\net9.0\atividade1-2.AssemblyInfoInputs.cache
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\obj\Debug\net9.0\atividade1-2.AssemblyInfo.cs
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\obj\Debug\net9.0\atividade1-2.csproj.CoreCompileInputs.cache
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\obj\Debug\net9.0\atividade1-2.dll
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\obj\Debug\net9.0\refint\atividade1-2.dll
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\obj\Debug\net9.0\atividade1-2.pdb
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\obj\Debug\net9.0\atividade1-2.genruntimeconfig.cache
+C:\Users\ead_dev\Documents\miguel-passos\atividades-C#\atividade1-2\obj\Debug\net9.0\ref\atividade1-2.dll
